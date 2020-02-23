@@ -1,0 +1,7 @@
+# Wiki for BaekJoon
+---
+## Project for study algorithm
+
+
+## Algorithm
++ ### [Greedy Algorithm](Greedy)
