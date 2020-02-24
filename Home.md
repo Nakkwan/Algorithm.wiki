@@ -1,4 +1,4 @@
-# Wiki for BaekJoon
+# Wiki for Algorithm
 ---
 ## Project for study algorithm
 
