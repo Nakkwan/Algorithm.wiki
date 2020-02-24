@@ -5,4 +5,4 @@
 
 ## Algorithm
 + ### [Greedy Algorithm](Greedy)
-+ ### [Divide and Conquer](Divide and Conquer)
++ ### [Divide and Conquer](Divide&Conquer)
