@@ -6,4 +6,5 @@
 ## Algorithm
 + ### [Greedy Algorithm](Greedy)
 + ### [Divide and Conquer](Divide&Conquer)
-+ ### [Dynamic programming](DP)
++ ### [Dynamic Programming](DP)
++ ### [Binary Search](BS)
